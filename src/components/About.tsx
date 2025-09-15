@@ -2,7 +2,7 @@ import AccentBar from "./AccentBar";
 
 function About() {
   return (
-    <section id="about">
+    <section className="px-5 py-12" id="about">
       <h2>Sobre nós</h2>
       <AccentBar />
       <p className="text-text-secondary my-5 leading-relaxed">

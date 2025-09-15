@@ -22,9 +22,6 @@ html {
   h2 {
     @apply text-2xl text-text-primary font-bold font-[family-name:var(--font-raleway)] mb-2;
   }
-  section {
-    @apply px-5 py-12;
-  }
 }
 
 @layer utilities {
