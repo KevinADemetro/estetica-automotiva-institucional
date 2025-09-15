@@ -1,48 +1,59 @@
 "use client";
-import { useState } from "react";
+import { createContext, FC, useState } from "react";
+import ServiceCard from "./ServiceCard";
 
-export default function FlipCard() {
+interface FlipCardContextType {
+  flipped: boolean;
+}
+
+const FlipCardContext = createContext<FlipCardContextType | undefined>(undefined);
+
+interface FlipCardProps {
+  children: React.ReactNode;
+}
+interface FrontProps {
+  children: React.ReactNode;
+}
+
+interface BackProps {
+  children: React.ReactNode;
+}
+interface FlipCardComponent extends FC<FlipCardProps> {
+  Front: FC<FrontProps>;
+  Back: FC<BackProps>;
+}
+
+const FlipCard: FlipCardComponent = ({ children }: FlipCardProps) => {
   const [flipped, setFlipped] = useState(false);
 
   const handleClick = () => {
     setFlipped(!flipped);
   };
-
   return (
-    <div>
-      <div
-        className={`card w-64 h-64 rounded-lg perspective-1000 ${
-          flipped ? "rotate-y-180" : ""
-        }`}
-        onClick={handleClick}
-      >
-        <div className="card-front">
-          <div className="relative w-full h-2/3">
-            <div className="absolute bottom-3 right-3 bg-black/60 text-white text-xs px-2 py-1 rounded-md">
-              Clique para ver o depois
-            </div>
-            <img src="/antes.jpg" alt="" className="w-full h-full object-cover" />
-            <span className="absolute top-1 left-1 bg-accent text-text-primary text-xs px-2 py-1 rounded-full">
-              Antes
-            </span>
-          </div>
-          <div className="p-3">
-            <h3 className="text-lg font-semibold text-text-primary">Lavação</h3>
-          </div>
-        </div>
-
-        <div className="card-back">
-          <div className="relative w-full h-2/3">
-            <img src="/depois.jpg" alt="" className="w-full h-full object-cover" />
-            <span className="absolute top-1 left-1 bg-accent text-text-primary text-xs px-2 py-1 rounded-full">
-              Depois
-            </span>
-          </div>
-          <div className="p-3">
-            <h3 className="text-lg font-semibold text-text-primary">Lavação</h3>
-          </div>
+    <FlipCardContext.Provider value={{ flipped }}>
+      <div>
+        <div
+          className={`card w-64 h-70 rounded-lg perspective-1000 ${
+            flipped ? "rotate-y-180" : ""
+          }`}
+          onClick={handleClick}
+        >
+          {children}
         </div>
       </div>
-    </div>
+    </FlipCardContext.Provider>
   );
-}
+};
+
+const Front: FC<FrontProps> = ({ children }) => {
+  return <div className="card-front">{children}</div>;
+};
+
+const Back: FC<BackProps> = ({ children }) => {
+  return <div className="card-back">{children}</div>;
+};
+
+FlipCard.Front = Front;
+FlipCard.Back = Back;
+
+export { FlipCard };
