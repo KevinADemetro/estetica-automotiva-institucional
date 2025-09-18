@@ -1,42 +1,45 @@
-import CustomLink from "./CustomLink";
 import { Service } from "@/data";
+import LavacaoCarroIcon from "./icons/LavacaoCarroIcon";
+import PolimentoCarroIcon from "./icons/PolimentoCarroIcon";
+import InteriorCarroIcon from "./icons/InteriorCarroIcon";
+import MotorCarroIcon from "./icons/MotorCarroIcon";
+import FarolCarroIcon from "./icons/FarolCarroIcon";
+import VolanteIcon from "./icons/VolanteIcon";
+import Link from "next/link";
 
-function ServiceCard({
-  service,
-  tooltip,
-  badgeLabel,
-  img,
-}: {
-  service: Service;
-  tooltip?: string;
-  badgeLabel: string;
-  img: string;
-}) {
-  const { name, slug } = service;
+function ServiceCard({ service }: { service: Service }) {
   return (
-    <>
-      <div className="relative w-full">
-        {tooltip && (
-          <div className="absolute bottom-3 right-3 bg-black/60 text-white text-xs px-2 py-1 rounded-md">
-            {tooltip}
-          </div>
-        )}
-        <img src={img} alt="" className="w-full h-full object-cover" />
-        <span className="absolute top-1 left-1 bg-accent text-text-primary text-xs px-2 py-1 rounded-full">
-          {badgeLabel}
-        </span>
-      </div>
-      <div className="p-3 flex flex-col justify-between bg-bg-primary gap-2">
-        <h3 className="text-lg font-semibold text-text-primary">{name}</h3>
-        <div className="flex gap-2">
-          <CustomLink variant="secondary" href={`/servicos/${slug}`}>
-            Saiba Mais
-          </CustomLink>
-          <CustomLink href="/">Agendar</CustomLink>
-        </div>
-      </div>
-    </>
+    <div className="flex flex-col rounded-xl bg-bg-primary p-6 shadow hover:shadow-md transition">
+      <div className="flex justify-center mb-4">{getServiceIcon(service.icon)}</div>
+      <h3 className="text-xl text-text-primary font-semibold mb-2">{service.name}</h3>
+      <p className="text-text-secondary text-sm">{service.description}</p>
+      <Link
+        className="text-accent border p-3 border-accent mt-5"
+        href={`/servicos/${service.slug}`}
+      >
+        Saiba mais
+      </Link>
+    </div>
   );
 }
 
 export default ServiceCard;
+
+export function getServiceIcon(icon: Service["icon"]) {
+  switch (icon) {
+    case "LavacaoCarroIcon":
+      return <LavacaoCarroIcon size={60} className="text-white" />;
+    case "PolimentoCarroIcon":
+      return <PolimentoCarroIcon size={60} className="text-white" />;
+    case "InteriorCarroIcon":
+      return <InteriorCarroIcon size={60} className="text-white" />;
+    case "MotorCarroIcon":
+      return <MotorCarroIcon size={60} className="text-white" />;
+    case "FarolCarroIcon":
+      return <FarolCarroIcon size={60} className="text-white" />;
+    case "VolanteIcon":
+      return <VolanteIcon size={60} className="text-white" />;
+    default:
+      return null;
+  }
+}

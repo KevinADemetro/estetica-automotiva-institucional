@@ -60,46 +60,50 @@ export const testimonials = [
 export type Service = {
   name: string;
   slug: string;
+  description: string;
+  icon:
+    | "LavacaoCarroIcon"
+    | "PolimentoCarroIcon"
+    | "InteriorCarroIcon"
+    | "MotorCarroIcon"
+    | "FarolCarroIcon"
+    | "VolanteIcon";
 };
+
 export const services = [
   {
     name: "Lavação",
     slug: "lavacao",
+    description:
+      "Lavagem completa da parte externa do veículo, removendo sujeiras e detritos.",
+    icon: "LavacaoCarroIcon",
   },
   {
-    name: "Polimento de pintura",
-    slug: "polimento-de-pintura",
+    name: "Polimento",
+    slug: "polimento",
+    description:
+      "Polimento profissional para restaurar o brilho da pintura e eliminar micro-riscos.",
+    icon: "PolimentoCarroIcon",
   },
   {
-    name: "Cristalização de pintura",
-    slug: "cristalizacao-de-pintura",
-  },
-  {
-    name: "Higienização interna",
+    name: "Higienização Interna",
     slug: "higienizacao-interna",
+    description:
+      "Limpeza profunda de bancos, carpetes e painel, eliminando ácaros e odores.",
+    icon: "InteriorCarroIcon",
   },
   {
-    name: "Hidratação de couro",
-    slug: "hidratacao-de-couro",
+    name: "Polimento de Faróis",
+    slug: "polimento-farois",
+    description:
+      "Restauração e polimento dos faróis para melhorar a iluminação e a estética.",
+    icon: "FarolCarroIcon",
   },
   {
-    name: "Revitalização de plásticos",
-    slug: "revitalizacao-de-plasticos",
+    name: "Higienização do Motor",
+    slug: "higienizacao-motor",
+    description:
+      "Limpeza detalhada do compartimento do motor, garantindo melhor conservação.",
+    icon: "MotorCarroIcon",
   },
-  {
-    name: "Lavagem de motor",
-    slug: "lavagem-de-motor",
-  },
-  {
-    name: "Vitrificação de pintura",
-    slug: "vitrificacao-de-pintura",
-  },
-  {
-    name: "Enceramento automotivo",
-    slug: "enceramento-automotivo",
-  },
-  {
-    name: "Descontaminação de pintura",
-    slug: "descontaminacao-de-pintura",
-  },
-];
+] as const satisfies Service[];

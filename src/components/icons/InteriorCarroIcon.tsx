@@ -1,4 +1,4 @@
-function InteriorCarro({
+function InteriorCarroIcon({
   size = 40,
   className = "",
 }: {
@@ -134,4 +134,4 @@ l6 -66 -367 0 -366 0 0 63 c0 108 53 189 150 231 44 19 352 22 411 4z m431
   );
 }
 
-export default InteriorCarro;
+export default InteriorCarroIcon;

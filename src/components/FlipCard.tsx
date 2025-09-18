@@ -1,6 +1,6 @@
 "use client";
 import { createContext, FC, useState } from "react";
-import ServiceCard from "./ServiceCard";
+import ServiceCard from "./ServiceCardPhoto";
 
 interface FlipCardContextType {
   flipped: boolean;
