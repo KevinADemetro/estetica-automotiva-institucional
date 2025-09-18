@@ -1,19 +1,21 @@
 import CustomLink from "./CustomLink";
+import { Service } from "@/data";
 
 function ServiceCard({
-  serviceName,
-  img,
-  badgeLabel,
+  service,
   tooltip,
+  badgeLabel,
+  img,
 }: {
-  serviceName: string;
-  img: string;
-  badgeLabel: string;
+  service: Service;
   tooltip?: string;
+  badgeLabel: string;
+  img: string;
 }) {
+  const { name, slug } = service;
   return (
-    <div>
-      <div className="relative w-full h-2/3">
+    <>
+      <div className="relative w-full">
         {tooltip && (
           <div className="absolute bottom-3 right-3 bg-black/60 text-white text-xs px-2 py-1 rounded-md">
             {tooltip}
@@ -24,16 +26,16 @@ function ServiceCard({
           {badgeLabel}
         </span>
       </div>
-      <div className="p-3 flex flex-col justify-between h-1/3">
-        <h3 className="text-lg font-semibold text-text-primary">{serviceName}</h3>
+      <div className="p-3 flex flex-col justify-between bg-bg-primary gap-2">
+        <h3 className="text-lg font-semibold text-text-primary">{name}</h3>
         <div className="flex gap-2">
-          <CustomLink variant="secondary" href="/servicos/">
+          <CustomLink variant="secondary" href={`/servicos/${slug}`}>
             Saiba Mais
           </CustomLink>
           <CustomLink href="/">Agendar</CustomLink>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 

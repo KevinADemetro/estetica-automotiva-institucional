@@ -31,15 +31,11 @@ const FlipCard: FlipCardComponent = ({ children }: FlipCardProps) => {
   };
   return (
     <FlipCardContext.Provider value={{ flipped }}>
-      <div>
-        <div
-          className={`card w-64 h-70 rounded-lg perspective-1000 ${
-            flipped ? "rotate-y-180" : ""
-          }`}
-          onClick={handleClick}
-        >
-          {children}
-        </div>
+      <div
+        className={`card rounded-lg perspective-1000 ${flipped ? "rotate-y-180" : ""}`}
+        onClick={handleClick}
+      >
+        {children}
       </div>
     </FlipCardContext.Provider>
   );
