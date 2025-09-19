@@ -1,61 +1,16 @@
+import { faker } from "@faker-js/faker";
+
 export type Testimonial = {
   message: string;
   clientName: string;
   photo: string;
 };
 
-export const testimonials = [
-  {
-    message: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    clientName: "Alice Johnson",
-    photo: "/photos/photo1.jpg",
-  },
-  {
-    message: "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    clientName: "Bruno Smith",
-    photo: "/photos/photo2.jpg",
-  },
-  {
-    message: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-    clientName: "Carla Martins",
-    photo: "/photos/photo3.jpg",
-  },
-  {
-    message: "Duis aute irure dolor in reprehenderit in voluptate velit esse.",
-    clientName: "Daniel Costa",
-    photo: "/photos/photo4.jpg",
-  },
-  {
-    message: "Excepteur sint occaecat cupidatat non proident, sunt in culpa.",
-    clientName: "Elena Rocha",
-    photo: "/photos/photo5.jpg",
-  },
-  {
-    message: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    clientName: "Fernando Lima",
-    photo: "/photos/photo6.jpg",
-  },
-  {
-    message: "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    clientName: "Gabriela Souza",
-    photo: "/photos/photo7.jpg",
-  },
-  {
-    message: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-    clientName: "Henrique Alves",
-    photo: "/photos/photo8.jpg",
-  },
-  {
-    message: "Duis aute irure dolor in reprehenderit in voluptate velit esse.",
-    clientName: "Isabela Fernandes",
-    photo: "/photos/photo9.jpg",
-  },
-  {
-    message: "Excepteur sint occaecat cupidatat non proident, sunt in culpa.",
-    clientName: "João Pedro",
-    photo: "/photos/photo10.jpg",
-  },
-];
+export const testimonials: Testimonial[] = Array.from({ length: 10 }, () => ({
+  message: faker.lorem.sentence(),
+  clientName: faker.person.fullName(),
+  photo: faker.image.avatar(),
+}));
 
 export type Service = {
   name: string;
@@ -107,3 +62,8 @@ export const services = [
     icon: "MotorCarroIcon",
   },
 ] as const satisfies Service[];
+
+export const linkBaseWhatsapp = "https://wa.me/5599999999999";
+export const linkInstragram = "https://www.instagram.com/kevinademetro/";
+export const linkGoogleMaps = "https://maps.app.goo.gl/7abNyzT7fc6qbWADA";
+export const marca = "Luminare Auto";

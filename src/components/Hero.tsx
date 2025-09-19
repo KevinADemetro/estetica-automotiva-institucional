@@ -1,3 +1,4 @@
+import { marca } from "@/data";
 import Overlay from "./Overlay";
 import SectionFade from "./SectionFade";
 
@@ -8,7 +9,7 @@ function Hero() {
       <div className="z-10 flex flex-col justify-center ml-5 h-full text-text-primary">
         <div className="animate-slide-fade-in w-[80vw]">
           <h1 className="text-4xl font-bold font-[family-name:var(--font-raleway)]">
-            Luminare Auto
+            {marca}
           </h1>
           <p className="mt-4 text-lg opacity-80">
             Especialistas em estética automotiva premium

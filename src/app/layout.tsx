@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Raleway, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const raleway = Raleway({
   variable: "--font-raleway",
@@ -30,14 +31,7 @@ export default function RootLayout({
       >
         <Header />
         {children}
-        <footer className="h-[100vh] bg-bg-secondary">
-          <a
-            href="https://www.flaticon.com/br/icones-gratis/polones"
-            title="polonês ícones"
-          >
-            Polonês ícones criados por Ayub Irawan - Flaticon
-          </a>
-        </footer>
+        <Footer />
       </body>
     </html>
   );
