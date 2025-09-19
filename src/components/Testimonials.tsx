@@ -1,6 +1,6 @@
 import TestimonialCard from "./TestimonialCard";
 import { testimonials } from "@/data";
-import Carousel from "./Carousel";
+import Carousel from "./emblaCarousel/Carousel";
 
 function Testimonials() {
   return (

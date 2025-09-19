@@ -2,13 +2,11 @@
 import { useState } from "react";
 import { services } from "@/data";
 import ServiceCard from "./ServiceCard";
-import Link from "next/link";
 
 export default function Services() {
   const [visibleCount, setVisibleCount] = useState(3);
 
   const handleShowMore = () => {
-    // Exibe +3 a cada clique ou até acabar a lista
     setVisibleCount((prev) => Math.min(prev + 3, services.length));
   };
 
