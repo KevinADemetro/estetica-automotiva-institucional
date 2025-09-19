@@ -3,22 +3,24 @@
 import { MapIcon } from "@heroicons/react/24/outline";
 import AccentBar from "./AccentBar";
 import InstagramIcon from "./icons/InstagramIcon";
+import WhatsappIcon from "./icons/WhatsappIcon";
 import Link from "next/link";
 import { linkBaseWhatsapp, linkGoogleMaps, linkInstragram } from "@/data";
-import WhatsappIcon from "./icons/WhatsappIcon";
 
 export default function Contact() {
   return (
     <section className="relative bg-gradient-to-b from-bg-secondary to-bg-primary py-16">
-      <div className="max-w-6xl mx-auto px-4 lg:px-8">
-        <div className="flex flex-col items-center">
-          <h2 className="text-2xl text-text-primary">Entre em Contato</h2>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-center mb-12">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
+            Entre em Contato
+          </h2>
           <AccentBar />
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          <div className="flex flex-col space-y-8 lg:text-left">
-            <p className="text-lg text-text-secondary leading-relaxed">
+          <div className="flex flex-col space-y-8 text-center lg:text-left">
+            <p className="text-base sm:text-lg md:text-xl text-text-secondary leading-relaxed max-w-xl mx-auto lg:mx-0">
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
               laboriosam tempore tenetur vel.
             </p>
@@ -28,7 +30,7 @@ export default function Contact() {
                 href={linkBaseWhatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center sm:justify-start gap-3 rounded-xl bg-gradient-to-r from-green-400 to-green-700 px-6 py-4 text-text-primary shadow-lg"
+                className="flex items-center justify-center sm:justify-start gap-3 rounded-xl bg-gradient-to-r from-green-400 to-green-700 px-6 py-4 text-text-primary shadow-lg hover:shadow-xl transition"
               >
                 <WhatsappIcon className="h-6 w-6" />
                 <span className="font-medium text-lg">WhatsApp</span>
@@ -43,6 +45,7 @@ export default function Contact() {
                 <InstagramIcon className="h-7 w-7" />
                 <span className="font-medium text-lg">Instagram</span>
               </Link>
+
               <Link
                 href={linkGoogleMaps}
                 target="_blank"
