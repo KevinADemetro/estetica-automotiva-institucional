@@ -8,7 +8,7 @@ import { useAutoplay } from "./EmblaCarouselAutoplay";
 
 const Carousel: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "center" }, [
-    Autoplay({ delay: 1500 }),
+    Autoplay({ delay: 1900 }),
   ]);
 
   const { onPrevButtonClick, onNextButtonClick } = usePrevNextButtons(emblaApi);
