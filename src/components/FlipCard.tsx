@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { cloneElement, isValidElement, ReactElement, ReactNode, useState } from "react";
 
-function FlipCard({
+const FlipCard = function FlipCard({
   children,
   className = "",
   width,
@@ -29,6 +29,41 @@ function FlipCard({
       {children}
     </div>
   );
-}
+};
 
-export default FlipCard;
+const Front = function Front({
+  children,
+}: {
+  children: ReactElement<{ className?: string }>;
+}) {
+  if (!isValidElement(children)) {
+    return <>{children}</>;
+  }
+
+  return cloneElement(children as ReactElement<{ className?: string }>, {
+    className: `${
+      children.props.className ?? ""
+    } absolute w-full h-full backface-hidden flex justify-center items-center`,
+  });
+};
+
+const Back = function Back({
+  children,
+}: {
+  children: ReactElement<{ className?: string }>;
+}) {
+  if (!isValidElement(children)) {
+    return <>{children}</>;
+  }
+
+  return cloneElement(children as ReactElement<{ className?: string }>, {
+    className: `${
+      children.props.className ?? ""
+    } absolute w-full h-full backface-hidden flex justify-center items-center rotate-y-180`,
+  });
+};
+
+FlipCard.Front = Front;
+FlipCard.Back = Back;
+
+export { FlipCard };

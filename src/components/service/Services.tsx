@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { services } from "@/data";
 import ServiceCard from "./ServiceCard";
-import AccentBar from "./AccentBar";
+import AccentBar from "../AccentBar";
 
 export default function Services() {
   const [visibleCount, setVisibleCount] = useState(3);

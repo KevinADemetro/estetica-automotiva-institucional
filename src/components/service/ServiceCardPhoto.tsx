@@ -1,4 +1,4 @@
-import CustomLink from "./CustomLink";
+import CustomLink from "../CustomLink";
 import { Service } from "@/data";
 
 function ServiceCardPhoto() {

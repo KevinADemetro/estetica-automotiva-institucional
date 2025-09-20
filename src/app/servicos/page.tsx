@@ -1,4 +1,4 @@
-import ServiceFlipCard from "@/components/ServiceFlipCard";
+import ServiceFlipCard from "@/components/service/ServiceFlipCard";
 import { services } from "@/data";
 
 function page() {
@@ -7,7 +7,6 @@ function page() {
       {/* {services.map((service) => ( */}
       <ServiceFlipCard />
       <ServiceFlipCard />
-      {/* <ServiceFlipCard /> */}
       {/* ))} */}
     </div>
   );

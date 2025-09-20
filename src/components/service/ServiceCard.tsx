@@ -1,10 +1,10 @@
 import { Service } from "@/data";
-import LavacaoCarroIcon from "./icons/LavacaoCarroIcon";
-import PolimentoCarroIcon from "./icons/PolimentoCarroIcon";
-import InteriorCarroIcon from "./icons/InteriorCarroIcon";
-import MotorCarroIcon from "./icons/MotorCarroIcon";
-import FarolCarroIcon from "./icons/FarolCarroIcon";
-import VolanteIcon from "./icons/VolanteIcon";
+import LavacaoCarroIcon from "../icons/LavacaoCarroIcon";
+import PolimentoCarroIcon from "../icons/PolimentoCarroIcon";
+import InteriorCarroIcon from "../icons/InteriorCarroIcon";
+import MotorCarroIcon from "../icons/MotorCarroIcon";
+import FarolCarroIcon from "../icons/FarolCarroIcon";
+import VolanteIcon from "../icons/VolanteIcon";
 import Link from "next/link";
 
 function ServiceCard({ service }: { service: Service }) {

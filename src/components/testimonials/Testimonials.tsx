@@ -1,8 +1,8 @@
 import TestimonialCard from "./TestimonialCard";
 import { testimonials } from "@/data";
-import Carousel from "./emblaCarousel/Carousel";
-import AccentBar from "./AccentBar";
-import SectionFade from "./SectionFade";
+import Carousel from "../emblaCarousel/Carousel";
+import AccentBar from "../AccentBar";
+import SectionFade from "../SectionFade";
 
 function Testimonials() {
   return (
