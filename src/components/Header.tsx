@@ -1,5 +1,5 @@
-import { Bars3Icon } from "@heroicons/react/24/outline";
 import Link from "next/link";
+import MenuModal from "./MenuModal";
 
 export function Header() {
   return (
@@ -7,7 +7,7 @@ export function Header() {
       <div className="flex justify-between">
         <Link href="/">logo</Link>
         <div className="flex gap-3">
-          <Bars3Icon className="size-6" />
+          <MenuModal />
         </div>
       </div>
     </header>
