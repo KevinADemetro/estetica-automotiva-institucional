@@ -17,7 +17,7 @@ function ServiceFlipCard({ service }: { service: Service }) {
             img={service.name}
             slug={service.slug}
             badge="Antes"
-            whatsAppMessage=""
+            whatsAppMessage={service.whatsAppMessage}
             showToolTip={true}
           />
         </div>
@@ -29,7 +29,7 @@ function ServiceFlipCard({ service }: { service: Service }) {
             img={service.name}
             slug={service.slug}
             badge="Depois"
-            whatsAppMessage=""
+            whatsAppMessage={service.whatsAppMessage}
           />
         </div>
       </FlipCard.Back>

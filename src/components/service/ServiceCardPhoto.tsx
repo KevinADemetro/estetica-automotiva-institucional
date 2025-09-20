@@ -1,3 +1,4 @@
+import { linkBaseWhatsapp } from "@/data";
 import Link from "next/link";
 
 function ServiceCardPhoto({
@@ -5,16 +6,18 @@ function ServiceCardPhoto({
   img,
   slug,
   badge,
-  whatsAppMessage,
+  whatsAppMessage = "",
   showToolTip = false,
 }: {
   name: string;
   img: string;
   slug: string;
   badge: string;
-  whatsAppMessage: string;
+  whatsAppMessage?: string;
   showToolTip?: boolean;
 }) {
+  const linkWhatsapp = `${linkBaseWhatsapp}?text=${encodeURIComponent(whatsAppMessage)}`;
+
   return (
     <div className="w-full h-full rounded">
       <div className=" relative w-full h-2/3">
@@ -42,7 +45,7 @@ function ServiceCardPhoto({
           >
             Saber mais
           </Link>
-          <Link href="/" className="bg-accent text-text-primary rounded p-3">
+          <Link href={linkWhatsapp} className="bg-accent text-text-primary rounded p-3">
             Agendar
           </Link>
         </div>
