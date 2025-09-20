@@ -1,15 +1,37 @@
 "use client";
 import { Service } from "@/data";
 import { FlipCard } from "../FlipCard";
+import ServiceCardPhoto from "./ServiceCardPhoto";
 
-function ServiceFlipCard() {
+function ServiceFlipCard({ service }: { service: Service }) {
   return (
-    <FlipCard width="50vw" height="10vh">
+    <FlipCard
+      width="90vw"
+      height="135vw"
+      className="mx-2 mb-10 rounded animate-flip-hint bg-bg-700 shadow-[0_8px_16px_0_rgba(0,0,0,0.6)]"
+    >
       <FlipCard.Front>
-        <div className="bg-red-600 p-10 ">teste</div>
+        <div>
+          <ServiceCardPhoto
+            name={service.name}
+            img={service.name}
+            slug={service.slug}
+            badge="Antes"
+            whatsAppMessage=""
+            showToolTip={true}
+          />
+        </div>
       </FlipCard.Front>
       <FlipCard.Back>
-        <div className="bg-blue-600 p-10">teste b</div>
+        <div>
+          <ServiceCardPhoto
+            name={service.name}
+            img={service.name}
+            slug={service.slug}
+            badge="Depois"
+            whatsAppMessage=""
+          />
+        </div>
       </FlipCard.Back>
     </FlipCard>
   );

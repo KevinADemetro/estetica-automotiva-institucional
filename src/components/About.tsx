@@ -6,7 +6,6 @@ function About() {
       <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
         Sobre nós
       </h2>
-
       <AccentBar />
 
       <p className="text-text-secondary my-5 leading-relaxed text-base sm:text-lg md:text-xl max-w-3xl">

@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${raleway.variable} ${plusJakartaSans.variable} bg-bg-primary font-[family-name:var(--font-plus-jakarta-sans)]`}
+        className={`${raleway.variable} ${plusJakartaSans.variable} bg-bg-500 font-[family-name:var(--font-plus-jakarta-sans)]`}
       >
         <Header />
         {children}

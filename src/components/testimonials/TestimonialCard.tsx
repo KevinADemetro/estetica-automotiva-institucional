@@ -3,7 +3,7 @@ import { Testimonial } from "@/data";
 function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
   const { message, photo, clientName } = testimonial;
   return (
-    <div className="bg-bg-secondary p-6 rounded-xl shadow-md w-70 h-full">
+    <div className="bg-bg-300 p-6 rounded-xl shadow-md w-70 h-full">
       <p className="text-text-secondary italic">
         <span className="text-2xl">“</span>
         {message}

@@ -53,7 +53,7 @@ export function PrevButton({ onClick }: { onClick: () => void }) {
     <button onClick={onClick}>
       <ChevronLeftIcon
         width={30}
-        className="text-text-primary bg-bg-secondary rounded-full p-2"
+        className="text-text-primary bg-bg-300 rounded-full p-2"
       />
     </button>
   );
@@ -64,7 +64,7 @@ export function NextButton({ onClick }: { onClick: () => void }) {
     <button onClick={onClick}>
       <ChevronRightIcon
         width={30}
-        className="text-text-primary bg-bg-secondary rounded-full p-2"
+        className="text-text-primary bg-bg-300 rounded-full p-2"
       />
     </button>
   );

@@ -21,7 +21,7 @@ const FlipCard = function FlipCard({
         width,
         height,
       }}
-      className={`cursor-pointer transition-transform duration-1000 [transform-style:preserve-3d] shadow-[0_8px_16px_0_rgba(0,0,0,0.6)] ${
+      className={`cursor-pointer transition-transform duration-1000 [transform-style:preserve-3d] ${
         isFlipped ? "rotate-y-180" : ""
       } ${className}`}
       onClick={() => setIsFlipped(!isFlipped)}

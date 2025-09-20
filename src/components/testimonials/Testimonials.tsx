@@ -6,10 +6,7 @@ import SectionFade from "../SectionFade";
 
 function Testimonials() {
   return (
-    <section
-      id="testimonials"
-      className="py-16 px-4 sm:px-6 md:px-12 bg-bg-primary relative"
-    >
+    <section id="testimonials" className="py-16 px-4 sm:px-6 md:px-12 bg-bg-500 relative">
       <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-text-primary">
         O que nossos clientes dizem
       </h2>

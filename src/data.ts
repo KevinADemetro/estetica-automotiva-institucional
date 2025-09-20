@@ -23,6 +23,8 @@ export type Service = {
     | "MotorCarroIcon"
     | "FarolCarroIcon"
     | "VolanteIcon";
+  images: object;
+  whatsAppMessage: string;
 };
 
 export const services = [
@@ -32,6 +34,11 @@ export const services = [
     description:
       "Lavagem completa da parte externa do veículo, removendo sujeiras e detritos.",
     icon: "LavacaoCarroIcon",
+    images: {
+      antes: { mobile: "", sm: "", md: "", lg: "" },
+      depois: { mobile: "", sm: "", md: "", lg: "" },
+    },
+    whatsAppMessage: "",
   },
   {
     name: "Polimento",
@@ -39,6 +46,11 @@ export const services = [
     description:
       "Polimento profissional para restaurar o brilho da pintura e eliminar micro-riscos.",
     icon: "PolimentoCarroIcon",
+    images: {
+      antes: { mobile: "", sm: "", md: "", lg: "" },
+      depois: { mobile: "", sm: "", md: "", lg: "" },
+    },
+    whatsAppMessage: "",
   },
   {
     name: "Higienização Interna",
@@ -46,6 +58,11 @@ export const services = [
     description:
       "Limpeza profunda de bancos, carpetes e painel, eliminando ácaros e odores.",
     icon: "InteriorCarroIcon",
+    images: {
+      antes: { mobile: "", sm: "", md: "", lg: "" },
+      depois: { mobile: "", sm: "", md: "", lg: "" },
+    },
+    whatsAppMessage: "",
   },
   {
     name: "Polimento de Faróis",
@@ -53,6 +70,11 @@ export const services = [
     description:
       "Restauração e polimento dos faróis para melhorar a iluminação e a estética.",
     icon: "FarolCarroIcon",
+    images: {
+      antes: { mobile: "", sm: "", md: "", lg: "" },
+      depois: { mobile: "", sm: "", md: "", lg: "" },
+    },
+    whatsAppMessage: "",
   },
   {
     name: "Higienização do Motor",
@@ -60,6 +82,11 @@ export const services = [
     description:
       "Limpeza detalhada do compartimento do motor, garantindo melhor conservação.",
     icon: "MotorCarroIcon",
+    images: {
+      antes: { mobile: "", sm: "", md: "", lg: "" },
+      depois: { mobile: "", sm: "", md: "", lg: "" },
+    },
+    whatsAppMessage: "",
   },
 ] as const satisfies Service[];
 

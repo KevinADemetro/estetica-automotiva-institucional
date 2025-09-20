@@ -9,7 +9,7 @@ import Link from "next/link";
 
 function ServiceCard({ service }: { service: Service }) {
   return (
-    <div className="flex flex-col rounded-xl bg-bg-primary p-6 shadow hover:shadow-md transition">
+    <div className="flex flex-col rounded-xl bg-bg-500 p-6 shadow hover:shadow-md transition">
       <div className="flex justify-center mb-4">{getServiceIcon(service.icon)}</div>
       <h3 className="text-xl text-text-primary font-semibold mb-2">{service.name}</h3>
       <p className="text-text-secondary text-sm">{service.description}</p>

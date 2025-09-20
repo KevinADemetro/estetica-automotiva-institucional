@@ -5,7 +5,7 @@ import WhatsappIcon from "./icons/WhatsappIcon";
 
 export default function Footer() {
   return (
-    <footer className="bg-bg-footer text-text-secondary">
+    <footer className="bg-bg-700 text-text-secondary">
       <div className="mx-auto max-w-screen-xl px-4 py-6 flex flex-col items-center space-y-4 text-sm">
         <span className="text-lg font-semibold">{marca}</span>
 

@@ -10,7 +10,7 @@ function MenuModal() {
         <Bars3Icon className="size-6" />
       </SideDrawer.Open>
       <SideDrawer.Window name="menu" openPosition="top">
-        <div className="bg-bg-primary p-5 h-full flex flex-col">
+        <div className="bg-bg-500 p-5 h-full flex flex-col">
           <div className="flex justify-between items-center mb-8">
             <h2 className="text-xl font-bold text-text-primary">Menu</h2>
             <SideDrawer.Close />

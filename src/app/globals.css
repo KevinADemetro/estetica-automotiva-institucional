@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg-primary: #1c1c1c;
-  --color-bg-secondary: #2a2a2a;
-  --color-bg-footer: #141414;
+  --color-bg-300: #2a2a2a;
+  --color-bg-500: #1c1c1c;
+  --color-bg-700: #141414;
   --color-backdrop: rgba(0, 0, 0, 0.7);
 
   --color-text-primary: #f5f5f5;
@@ -47,5 +47,19 @@ html {
 
   .animate-slide-fade-in {
     animation: slide-fade-in 1s ease-out forwards;
+  }
+
+  @keyframes wiggle-3d {
+    0%,
+    100% {
+      transform: rotateY(0deg);
+    }
+
+    50% {
+      transform: rotateY(-20deg);
+    }
+  }
+  .animate-flip-hint {
+    animation: wiggle-3d 1s ease-in-out 2;
   }
 }

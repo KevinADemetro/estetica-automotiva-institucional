@@ -9,7 +9,7 @@ import { linkBaseWhatsapp, linkGoogleMaps, linkInstragram } from "@/data";
 
 export default function Contact() {
   return (
-    <section className="relative bg-gradient-to-b from-bg-secondary to-bg-primary py-16">
+    <section className="relative bg-gradient-to-b from-bg-300 to-bg-500 py-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center mb-12">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
