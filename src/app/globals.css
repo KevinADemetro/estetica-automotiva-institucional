@@ -29,7 +29,7 @@ html {
 
 @layer base {
   h2 {
-    @apply text-2xl text-text-primary font-bold font-[family-name:var(--font-raleway)] mb-2;
+    @apply text-2xl text-text-primary font-[family-name:var(--font-raleway)] mb-2;
   }
 }
 

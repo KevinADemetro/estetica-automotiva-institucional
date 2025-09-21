@@ -4,9 +4,7 @@ import Image from "@/components/Image";
 function About() {
   return (
     <section className="px-4 sm:px-6 md:px-12 py-12" id="about">
-      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
-        Sobre nós
-      </h2>
+      <h2 className="text-3xl sm:text-4xl md:text-5xl text-text-primary">Sobre nós</h2>
       <AccentBar />
 
       <p className="text-text-secondary my-5 leading-relaxed text-base sm:text-lg md:text-xl max-w-3xl">

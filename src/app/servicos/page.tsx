@@ -5,7 +5,7 @@ import { services } from "@/data";
 function page() {
   return (
     <section className="py-20 px-5">
-      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
+      <h2 className="text-3xl sm:text-4xl md:text-5xl text-text-primary">
         Nossos Serviços
       </h2>
       <AccentBar />

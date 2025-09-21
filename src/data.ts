@@ -12,6 +12,13 @@ export const testimonials: Testimonial[] = Array.from({ length: 10 }, () => ({
   photo: faker.image.avatar(),
 }));
 
+export type Section = {
+  title?: string;
+  content?: string;
+  imagePath?: string;
+  list?: string[];
+};
+
 export type Service = {
   name: string;
   slug: string;
@@ -26,6 +33,7 @@ export type Service = {
   imgAntes: string;
   imgDepois: string;
   whatsAppMessage: string;
+  sections: Section[];
 };
 
 export const services = [
@@ -38,6 +46,24 @@ export const services = [
     imgAntes: "/images/services/lavacao-antes",
     imgDepois: "/images/services/lavacao-depois",
     whatsAppMessage: "",
+    sections: [
+      {
+        title: "Por que escolher nossa lavação",
+        content:
+          "Usamos produtos de alta qualidade e técnicas que não danificam a pintura.",
+      },
+      {
+        title: "Benefícios",
+        list: ["Remove sujeira e detritos", "Secagem rápida", "Protege a pintura"],
+      },
+      {
+        title: "Antes e Depois",
+        imagePath: "/images/services/lavacao-antes",
+      },
+      {
+        imagePath: "/images/services/lavacao-depois",
+      },
+    ],
   },
   {
     name: "Polimento",
@@ -48,6 +74,16 @@ export const services = [
     imgAntes: "/images/services/polimento-antes",
     imgDepois: "/images/services/polimento-depois",
     whatsAppMessage: "",
+    sections: [
+      {
+        title: "O que é polimento",
+        content: "Polimento remove micro-riscos e devolve o brilho original da pintura.",
+      },
+      {
+        title: "Vantagens do serviço",
+        list: ["Brilho intenso", "Proteção da pintura", "Acabamento profissional"],
+      },
+    ],
   },
   {
     name: "Higienização Interna",
@@ -58,6 +94,17 @@ export const services = [
     imgAntes: "/images/services/higienizacao-interna-antes",
     imgDepois: "/images/services/higienizacao-interna-depois",
     whatsAppMessage: "",
+    sections: [
+      {
+        title: "Procedimento",
+        content:
+          "Aspiramos e lavamos profundamente bancos, carpetes e painel, usando produtos seguros.",
+      },
+      {
+        title: "Benefícios",
+        list: ["Elimina odores", "Remove ácaros", "Ambiente mais saudável"],
+      },
+    ],
   },
   {
     name: "Polimento de Faróis",
@@ -68,6 +115,17 @@ export const services = [
     imgAntes: "/images/services/polimento-farol-antes",
     imgDepois: "/images/services/polomento-farol-depois",
     whatsAppMessage: "",
+    sections: [
+      {
+        title: "Como funciona",
+        content:
+          "Polimos os faróis removendo oxidação e riscos, deixando-os transparentes novamente.",
+      },
+      {
+        title: "Benefícios",
+        list: ["Melhora a iluminação", "Aumenta segurança", "Estética renovada"],
+      },
+    ],
   },
   {
     name: "Higienização do Motor",
@@ -78,6 +136,21 @@ export const services = [
     imgAntes: "/images/services/lavacao-motor-antes",
     imgDepois: "/images/services/lavacao-motor-depois",
     whatsAppMessage: "",
+    sections: [
+      {
+        title: "Procedimento",
+        content:
+          "Removemos sujeira, óleo e resíduos do motor sem danificar componentes sensíveis.",
+      },
+      {
+        title: "Benefícios",
+        list: [
+          "Maior durabilidade do motor",
+          "Melhora na performance",
+          "Visual limpo e profissional",
+        ],
+      },
+    ],
   },
 ] as const satisfies Service[];
 

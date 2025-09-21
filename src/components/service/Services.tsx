@@ -16,7 +16,7 @@ export default function Services() {
   return (
     <section className="bg-bg-300 py-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-12">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-text-primary">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl text-text-primary">
           Nossos Serviços
         </h2>
 
