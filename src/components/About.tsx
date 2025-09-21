@@ -1,4 +1,5 @@
 import AccentBar from "./AccentBar";
+import Image from "@/components/Image";
 
 function About() {
   return (
@@ -14,10 +15,9 @@ function About() {
         sapiente ipsam maiores inventore cupiditate?
       </p>
 
-      {/* Imagem */}
       <div className="mt-6 flex justify-center">
-        <img
-          src="/about.png"
+        <Image
+          path="/images/about"
           alt="Equipe da Luminare Auto realizando serviço de estética automotiva"
           className="rounded-lg max-w-full h-auto shadow-lg"
         />

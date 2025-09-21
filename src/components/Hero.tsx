@@ -4,7 +4,7 @@ import SectionFade from "./SectionFade";
 
 function Hero() {
   return (
-    <div className="relative bg-[url('/hero.png')] bg-cover bg-center h-[60vh] sm:h-[70vh] md:h-[80vh]">
+    <div className="relative bg-[url('/images/hero-mobile.webp')] sm:bg-[url('/images/hero-sm.webp')] md:bg-[url('/images/hero-md.webp')] lg:bg-[url('/images/hero-lg.webp')] bg-cover bg-center h-[60vh] sm:h-[70vh] md:h-[80vh]">
       <Overlay />
 
       <div className="z-10 flex flex-col justify-center ml-4 sm:ml-6 md:ml-12 h-full text-text-primary">
