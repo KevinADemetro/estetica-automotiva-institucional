@@ -14,7 +14,7 @@ function ServiceFlipCard({ service }: { service: Service }) {
         <div>
           <ServiceCardPhoto
             name={service.name}
-            img={service.name}
+            img={service.imgAntes}
             slug={service.slug}
             badge="Antes"
             whatsAppMessage={service.whatsAppMessage}
@@ -26,7 +26,7 @@ function ServiceFlipCard({ service }: { service: Service }) {
         <div>
           <ServiceCardPhoto
             name={service.name}
-            img={service.name}
+            img={service.imgDepois}
             slug={service.slug}
             badge="Depois"
             whatsAppMessage={service.whatsAppMessage}

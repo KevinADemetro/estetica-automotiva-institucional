@@ -1,5 +1,6 @@
 import { linkBaseWhatsapp } from "@/data";
 import Link from "next/link";
+import Image from "../Image";
 
 function ServiceCardPhoto({
   name,
@@ -24,12 +25,7 @@ function ServiceCardPhoto({
         <span className="absolute bg-accent px-2 py-1 rounded-full text-text-primary m-2">
           {badge}
         </span>
-        <img
-          src="/about.png"
-          alt={name}
-          loading="lazy"
-          className="w-full h-full object-cover rounded-t"
-        />
+        <Image path={img} alt={slug} className="w-full h-full object-cover rounded-t" />
         {showToolTip && (
           <span className="absolute text-xs bottom-0 right-0 bg-black/70 px-2 py-1 rounded-full text-text-primary/70 m-2">
             Clique para ver o depois
@@ -43,7 +39,7 @@ function ServiceCardPhoto({
             href={`/servicos/${slug}`}
             className="border border-accent text-accent p-3 rounded"
           >
-            Saber mais
+            Saiba mais
           </Link>
           <Link href={linkWhatsapp} className="bg-accent text-text-primary rounded p-3">
             Agendar

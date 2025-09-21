@@ -35,8 +35,8 @@ export const services = [
     description:
       "Lavagem completa da parte externa do veículo, removendo sujeiras e detritos.",
     icon: "LavacaoCarroIcon",
-    imgAntes: "",
-    imgDepois: "",
+    imgAntes: "/images/services/lavacao-antes",
+    imgDepois: "/images/services/lavacao-depois",
     whatsAppMessage: "",
   },
   {
@@ -45,8 +45,8 @@ export const services = [
     description:
       "Polimento profissional para restaurar o brilho da pintura e eliminar micro-riscos.",
     icon: "PolimentoCarroIcon",
-    imgAntes: "",
-    imgDepois: "",
+    imgAntes: "/images/services/polimento-antes",
+    imgDepois: "/images/services/polimento-depois",
     whatsAppMessage: "",
   },
   {
@@ -55,8 +55,8 @@ export const services = [
     description:
       "Limpeza profunda de bancos, carpetes e painel, eliminando ácaros e odores.",
     icon: "InteriorCarroIcon",
-    imgAntes: "",
-    imgDepois: "",
+    imgAntes: "/images/services/higienizacao-interna-antes",
+    imgDepois: "/images/services/higienizacao-interna-depois",
     whatsAppMessage: "",
   },
   {
@@ -65,8 +65,8 @@ export const services = [
     description:
       "Restauração e polimento dos faróis para melhorar a iluminação e a estética.",
     icon: "FarolCarroIcon",
-    imgAntes: "",
-    imgDepois: "",
+    imgAntes: "/images/services/polimento-farol-antes",
+    imgDepois: "/images/services/polomento-farol-depois",
     whatsAppMessage: "",
   },
   {
@@ -75,8 +75,8 @@ export const services = [
     description:
       "Limpeza detalhada do compartimento do motor, garantindo melhor conservação.",
     icon: "MotorCarroIcon",
-    imgAntes: "",
-    imgDepois: "",
+    imgAntes: "/images/services/lavacao-motor-antes",
+    imgDepois: "/images/services/lavacao-motor-depois",
     whatsAppMessage: "",
   },
 ] as const satisfies Service[];
