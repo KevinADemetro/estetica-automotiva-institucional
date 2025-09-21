@@ -1,5 +1,5 @@
 import AccentBar from "@/components/AccentBar";
-import ServiceFlipCard from "@/components/service/ServiceFlipCard";
+import ServiceShowcase from "@/components/service/ServiceShowcase";
 import { services } from "@/data";
 
 function page() {
@@ -9,9 +9,13 @@ function page() {
         Nossos Serviços
       </h2>
       <AccentBar />
-      <div className="flex flex-col items-center">
-        {services.map((service) => (
-          <ServiceFlipCard service={service} key={service.slug} />
+      <div className="flex flex-col gap-10">
+        {services.map((service, index) => (
+          <ServiceShowcase
+            service={service}
+            key={service.slug}
+            showToolTip={index === 0}
+          />
         ))}
       </div>
     </section>

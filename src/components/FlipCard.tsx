@@ -41,9 +41,7 @@ const Front = function Front({
   }
 
   return cloneElement(children as ReactElement<{ className?: string }>, {
-    className: `${
-      children.props.className ?? ""
-    } absolute w-full h-full backface-hidden flex justify-center items-center`,
+    className: `${children.props.className ?? ""} absolute w-full h-full backface-hidden`,
   });
 };
 
@@ -59,7 +57,7 @@ const Back = function Back({
   return cloneElement(children as ReactElement<{ className?: string }>, {
     className: `${
       children.props.className ?? ""
-    } absolute w-full h-full backface-hidden flex justify-center items-center rotate-y-180`,
+    } absolute w-full h-full backface-hidden rotate-y-180`,
   });
 };
 
