@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ImageFlipCard from "../ImageFlipCard";
 import { linkBaseWhatsapp, Service } from "@/data";
+import Image from "../Image";
 
 function ServiceShowcase({
   service,
@@ -13,20 +14,26 @@ function ServiceShowcase({
   const linkWhatsapp = `${linkBaseWhatsapp}?text=${encodeURIComponent(whatsAppMessage)}`;
 
   return (
-    <div key={slug}>
+    <div>
       <h2>{name}</h2>
       <p className="leading-relaxed text-text-primary">{description}</p>
       <div className="py-3">
-        <ImageFlipCard
-          frontPath={imgAntes}
-          frontAlt={name}
-          frontBadge="Antes"
-          backPath={imgDepois}
-          backAlt={name}
-          backBadge="Depois"
-          showToolTip={showToolTip}
-          toolTip={showToolTip ? "Clique para ver o depois" : null}
-        />
+        <div className="hidden sm:flex sm:gap-3">
+          <Image path={imgAntes} alt="" className="w-[70vh]" />
+          <Image path={imgDepois} alt="" className="w-[70vh]" />
+        </div>
+        <div className="sm:hidden block">
+          <ImageFlipCard
+            frontPath={imgAntes}
+            frontAlt={name}
+            frontBadge="Antes"
+            backPath={imgDepois}
+            backAlt={name}
+            backBadge="Depois"
+            showToolTip={showToolTip}
+            toolTip={showToolTip ? "Clique para ver o depois" : null}
+          />
+        </div>
       </div>
       <div className="flex gap-3 items-center">
         <Link
