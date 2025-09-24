@@ -45,7 +45,7 @@ export const services = [
     icon: "LavacaoCarroIcon",
     imgAntes: "/images/services/lavacao-antes",
     imgDepois: "/images/services/lavacao-depois",
-    whatsAppMessage: "",
+    whatsAppMessage: "Olá! Gostaria de agendar uma lavação completa para meu veículo.",
     sections: [
       {
         title: "Por que escolher nossa lavação",
@@ -73,7 +73,8 @@ export const services = [
     icon: "PolimentoCarroIcon",
     imgAntes: "/images/services/polimento-antes",
     imgDepois: "/images/services/polimento-depois",
-    whatsAppMessage: "",
+    whatsAppMessage:
+      "Olá! Tenho interesse no polimento para restaurar o brilho da pintura do meu carro.",
     sections: [
       {
         title: "O que é polimento",
@@ -93,7 +94,8 @@ export const services = [
     icon: "InteriorCarroIcon",
     imgAntes: "/images/services/higienizacao-interna-antes",
     imgDepois: "/images/services/higienizacao-interna-depois",
-    whatsAppMessage: "",
+    whatsAppMessage:
+      "Olá! Quero mais informações e um orçamento para higienização interna do meu veículo.",
     sections: [
       {
         title: "Procedimento",
@@ -114,7 +116,8 @@ export const services = [
     icon: "FarolCarroIcon",
     imgAntes: "/images/services/polimento-farol-antes",
     imgDepois: "/images/services/polomento-farol-depois",
-    whatsAppMessage: "",
+    whatsAppMessage:
+      "Olá! Gostaria de fazer o polimento dos faróis para melhorar a iluminação do meu carro.",
     sections: [
       {
         title: "Como funciona",
@@ -135,7 +138,8 @@ export const services = [
     icon: "MotorCarroIcon",
     imgAntes: "/images/services/lavacao-motor-antes",
     imgDepois: "/images/services/lavacao-motor-depois",
-    whatsAppMessage: "",
+    whatsAppMessage:
+      "Olá! Gostaria de solicitar um orçamento para higienização do motor do meu veículo.",
     sections: [
       {
         title: "Procedimento",
@@ -154,7 +158,7 @@ export const services = [
   },
 ] as const satisfies Service[];
 
-export const linkBaseWhatsapp = "https://wa.me/5599999999999";
+export const linkBaseWhatsapp = "https://wa.me/5548991079877";
 export const linkInstragram = "https://www.instagram.com/kevinademetro/";
 export const linkGoogleMaps = "https://maps.app.goo.gl/7abNyzT7fc6qbWADA";
 export const marca = "Luminare Auto";

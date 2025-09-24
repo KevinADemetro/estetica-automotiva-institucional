@@ -1,4 +1,6 @@
 import Section from "@/components/Section";
+import { getServiceIcon } from "@/components/service/ServiceCard";
+import ServiceCarousel from "@/components/service/ServiceCarousel";
 import { linkBaseWhatsapp, Section as SectionType, services } from "@/data";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -41,12 +43,36 @@ async function page({ params }: { params: Promise<{ slug: string }> }) {
           ))}
         </div>
       </div>
+
+      <h2 className="text-text-primary mb-3 px-3">Confira também:</h2>
+      <span className="sm:hidden">
+        <ServiceCarousel />
+      </span>
+      <div className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:p-3 sm:gap-3">
+        {services.map((service) => (
+          <div
+            key={service.slug}
+            className="text-text-secondary flex bg-bg-300 p-5 rounded items-center gap-3"
+          >
+            {getServiceIcon(service.icon)}
+            <div className="flex flex-col gap-1 w-full">
+              <h4>{service.name}</h4>
+              <Link
+                href={service.slug}
+                className="text-accent border border-accent p-1 text-center"
+              >
+                Saiba mais
+              </Link>
+            </div>
+          </div>
+        ))}
+      </div>
       <div className="flex justify-center">
         <Link
           href={linkWhatsapp}
           className="bg-accent text-text-primary rounded-full p-3 bottom-1 w-[90%] text-center fixed"
         >
-          Agende já pelo WhatsApp{" "}
+          Agende já pelo WhatsApp
         </Link>
       </div>
     </>

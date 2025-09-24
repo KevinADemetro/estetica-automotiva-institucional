@@ -4,6 +4,8 @@ import { services } from "@/data";
 
 export const metadata = {
   title: "Serviços",
+  description:
+    "Conheça todos os serviços da Luminare Auto em Tubarão-SC: polimento, higienização, vitrificação e muito mais.",
 };
 
 function page() {
