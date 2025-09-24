@@ -3,17 +3,17 @@ import Image from "./Image";
 
 function Section({
   title,
-  imagePath,
+  imagesPaths,
   content,
   list,
 }: {
   title?: string;
-  imagePath?: string;
+  imagesPaths?: string[];
   content?: string;
   list?: string[];
 }) {
   return (
-    <section className="py-5">
+    <section className={`py-5 ${imagesPaths ? "sm:col-span-2" : ""}`}>
       {title && (
         <>
           <h2>{title}</h2>
@@ -21,7 +21,18 @@ function Section({
         </>
       )}
       {content && <p>{content}</p>}
-      {imagePath && <Image path={imagePath} alt={title || "Imagem"} className="mt-2" />}
+      {imagesPaths && (
+        <div className="sm:grid sm:grid-cols-2">
+          {imagesPaths.map((imagePath) => (
+            <Image
+              key={imagePath}
+              path={imagePath}
+              alt={title || "Imagem"}
+              className="mt-2 sm:h-[90vh]"
+            />
+          ))}
+        </div>
+      )}
       {list && (
         <ul className="mt-2 list-disc list-inside">
           {list.map((item, i) => (

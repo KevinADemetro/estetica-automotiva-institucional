@@ -15,7 +15,7 @@ export const testimonials: Testimonial[] = Array.from({ length: 10 }, () => ({
 export type Section = {
   title?: string;
   content?: string;
-  imagePath?: string;
+  imagesPaths?: string[];
   list?: string[];
 };
 
@@ -58,10 +58,10 @@ export const services = [
       },
       {
         title: "Antes e Depois",
-        imagePath: "/images/services/lavacao-antes",
-      },
-      {
-        imagePath: "/images/services/lavacao-depois",
+        imagesPaths: [
+          "/images/services/lavacao-antes",
+          "/images/services/lavacao-depois",
+        ],
       },
     ],
   },

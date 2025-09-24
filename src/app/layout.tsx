@@ -15,7 +15,11 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: `Estética Automotiva | ${marca}`,
+  title: {
+    template: `%s | ${marca}`,
+    default: `Estética Automotiva | ${marca}`,
+  },
+
   description:
     "Luminare Auto – Estética automotiva em Tubarão-SC. Polimento, higienização e proteção para deixar seu carro impecável",
 };
