@@ -2,6 +2,10 @@ import AccentBar from "@/components/AccentBar";
 import ServiceShowcase from "@/components/service/ServiceShowcase";
 import { services } from "@/data";
 
+export const metadata = {
+  title: "Serviços",
+};
+
 function page() {
   return (
     <section className="py-20 px-5">

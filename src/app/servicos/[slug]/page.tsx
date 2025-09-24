@@ -6,6 +6,17 @@ export async function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const service = services.find((s) => s.slug === slug);
+  return {
+    title: `Serviço - ${service?.name}`,
+  };
+}
 async function page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = services.find((s) => s.slug === slug);

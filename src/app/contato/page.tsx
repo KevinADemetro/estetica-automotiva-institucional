@@ -2,6 +2,10 @@ import AccentBar from "@/components/AccentBar";
 import Contact from "@/components/Contact";
 import Image from "@/components/Image";
 
+export const metadata = {
+  title: "Contato",
+};
+
 function page() {
   return (
     <div className="pt-15 pb-10">
