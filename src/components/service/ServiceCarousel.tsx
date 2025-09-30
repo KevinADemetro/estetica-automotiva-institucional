@@ -15,7 +15,7 @@ function ServiceCarousel() {
             <div className="flex flex-col gap-1 w-full">
               <h4>{service.name}</h4>
               <Link
-                href={service.slug}
+                href={`/servicos/${service.slug}`}
                 className="text-accent border border-accent p-1 text-center"
               >
                 Saiba mais

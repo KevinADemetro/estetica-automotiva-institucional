@@ -29,7 +29,7 @@ async function page({ params }: { params: Promise<{ slug: string }> }) {
 
   return (
     <>
-      <div className="py-12 px-4 text-text-primary">
+      <div className="py-15 px-4 text-text-primary">
         <h1 className="text-3xl mb-5">{service.name}</h1>
         <div className="sm:grid sm:grid-cols-2">
           {service.sections.map((section: SectionType, i) => (
@@ -58,7 +58,7 @@ async function page({ params }: { params: Promise<{ slug: string }> }) {
             <div className="flex flex-col gap-1 w-full">
               <h4>{service.name}</h4>
               <Link
-                href={service.slug}
+                href={`/servicos/${service.slug}`}
                 className="text-accent border border-accent p-1 text-center"
               >
                 Saiba mais

@@ -16,7 +16,7 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
           className="w-10 h-10 rounded-full object-cover"
         />
         <div>
-          <h4 className="text-text-primary font-semibold">{clientName}</h4>
+          <h3 className="text-text-primary font-semibold">{clientName}</h3>
         </div>
       </div>
     </div>

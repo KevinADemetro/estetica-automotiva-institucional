@@ -8,9 +8,11 @@ function About() {
       <AccentBar />
 
       <p className="text-text-secondary my-5 leading-relaxed text-base sm:text-lg md:text-xl max-w-3xl">
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit distinctio eos ex
-        placeat amet ea in vitae dicta assumenda? Nemo doloribus ea, facere commodi ex
-        sapiente ipsam maiores inventore cupiditate?
+        Na <strong>Luminare Auto</strong>, acreditamos que cada veículo merece um cuidado
+        especial. Nosso compromisso é unir tecnologia, experiência e atenção aos detalhes
+        para oferecer serviços de estética automotiva que valorizam a beleza e a proteção
+        do seu carro. Mais do que aparência, buscamos entregar qualidade, confiança e a
+        sensação de dirigir um veículo sempre renovado.
       </p>
 
       <div className="mt-6 flex justify-center">

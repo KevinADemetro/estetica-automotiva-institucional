@@ -4,10 +4,31 @@ import SectionFade from "./SectionFade";
 
 function Hero() {
   return (
-    <div className="relative bg-[url('/images/hero-mobile.webp')] sm:bg-[url('/images/hero-sm.webp')] md:bg-[url('/images/hero-md.webp')] lg:bg-[url('/images/hero-lg.webp')] bg-cover bg-center h-[60vh] sm:h-[70vh] md:h-[80vh]">
+    <div className="relative h-[60vh] sm:h-[70vh] md:h-[80vh]">
       <Overlay />
-
-      <div className="z-10 flex flex-col justify-center ml-4 sm:ml-6 md:ml-12 h-full text-text-primary">
+      <picture className="w-full h-[60vh] sm:h-[70vh] md:h-[80vh] overflow-hidden">
+        <source
+          srcSet={`/images/hero-lg.webp`}
+          media="(min-width: 1024px)"
+          type="image/webp"
+        />
+        <source
+          srcSet={`/images/hero-md.webp`}
+          media="(min-width: 768px)"
+          type="image/webp"
+        />
+        <source
+          srcSet={`/images/hero-sm.webp`}
+          media="(min-width: 640px)"
+          type="image/webp"
+        />
+        <img
+          src={`/images/hero-mobile.webp`}
+          alt="hero"
+          className="w-full h-full object-cover"
+        />
+      </picture>
+      <div className="absolute top-0 z-10 flex flex-col justify-center ml-4 sm:ml-6 md:ml-12 h-full text-text-primary">
         <div className="animate-slide-fade-in w-[90vw] sm:w-[80vw] md:w-[60vw] lg:w-[50vw]">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-[family-name:var(--font-raleway)] leading-snug">
             {marca}

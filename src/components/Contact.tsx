@@ -21,8 +21,10 @@ export default function Contact() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="flex flex-col space-y-8 text-center lg:text-left">
             <p className="text-base sm:text-lg md:text-xl text-text-secondary leading-relaxed max-w-xl mx-auto lg:mx-0">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
-              laboriosam tempore tenetur vel.
+              Estamos prontos para cuidar do seu veículo com a qualidade que ele merece.
+              Fale conosco para tirar dúvidas, solicitar um orçamento ou agendar um
+              atendimento. Nossa equipe terá prazer em ajudar você a dar mais brilho e
+              proteção ao seu carro.
             </p>
 
             <div className="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0 justify-center lg:justify-start">

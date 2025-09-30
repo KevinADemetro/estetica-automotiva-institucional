@@ -55,6 +55,7 @@ export function PrevButton({ onClick }: { onClick: () => void }) {
         width={30}
         className="text-text-primary bg-bg-300 rounded-full p-2"
       />
+      <span className="sr-only">Imagem anterior</span>
     </button>
   );
 }
@@ -66,6 +67,7 @@ export function NextButton({ onClick }: { onClick: () => void }) {
         width={30}
         className="text-text-primary bg-bg-300 rounded-full p-2"
       />
+      <span className="sr-only">Próxima imagem</span>
     </button>
   );
 }

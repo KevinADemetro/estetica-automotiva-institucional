@@ -8,6 +8,7 @@ export function Header() {
       <div className="flex justify-between">
         <Link href="/">
           <LogoIcon />
+          <span className="sr-only">Voltar para a Home</span>
         </Link>
         <div className="flex gap-3">
           <MenuModal />
